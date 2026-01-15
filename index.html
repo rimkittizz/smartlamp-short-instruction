@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yeelight Bulb 1S - Инструкция</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #4a6fa5;
+            padding-bottom: 15px;
+        }
+        h1 {
+            color: #1a3a6c;
+            margin-bottom: 5px;
+            font-size: 24px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin-bottom: 25px;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+        }
+        .section-title {
+            color: #4a6fa5;
+            border-left: 4px solid #4a6fa5;
+            padding-left: 10px;
+            margin: 15px 0;
+            font-size: 18px;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background-color: #e3f0ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-weight: 500;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 14px;
+        }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #1a1a2e;
+                color: #e6e6e6;
+            }
+            .card {
+                background: #16213e;
+                box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            }
+            .highlight {
+                background-color: #0f3460;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>💡 Умная лампа Yeelight Bulb 1S</h1>
+        <p>Краткая инструкция по управлению через Telegram</p>
+    </div>
+
+    <div class="card">
+        <div class="section-title">Технические характеристики</div>
+        <ul>
+            <li><strong>Модель:</strong> Yeelight Bulb 1S</li>
+            <li><strong>Цоколь:</strong> E27</li>
+            <li><strong>Мощность:</strong> 8.5 Вт</li>
+            <li><strong>Яркость:</strong> 800 люмен</li>
+            <li><strong>Цвет:</strong> 1700K–6500K (тёплый-холодный белый)</li>
+            <li><strong>Срок службы:</strong> до 25 000 часов</li>
+            <li><strong>Подключение:</strong> Wi-Fi 2.4 ГГц</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="section-title">Управление через Telegram</div>
+        
+        <div class="highlight">
+            <strong>Перед началом:</strong>
+            <ul>
+                <li>Активируйте "Управление по LAN" в приложении Yeelight Classic</li>
+                <li>Укажите IP-адрес лампы в коде Python-скрипта</li>
+                <li>Запустите скрипт управления</li>
+            </ul>
+        </div>
+        
+        <p><strong>Основные команды:</strong></p>
+        <ul>
+            <li><code>/start</code> — активировать панель управления</li>
+            <li>Кнопка <strong>Включить✅/Выключить❌</strong> — базовое управление</li>
+            <li>Кнопки Яркость💡 <strong>25%, 50%, 75%, 100%</strong> — предустановленная яркость</li>
+            <li>Своя яркость💡 (10-100) — ручная регулировка яркости</li>
+            <li>Кнопка <strong>Режим свечи</strong> — имитация пламени</li>
+            <li>Кнопка <strong>Стоп</strong> — завершить специальные режимы</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <div class="section-title">Важно помнить</div>
+        <ul>
+            <li>Система работает только при запущенном Python-скрипте</li>
+            <li>Лампа должна быть в одной Wi-Fi сети с устройством управления</li>
+            <li>Для смены сети повторите настройку в приложении Yeelight Classic</li>
+            <li>Максимальная задержка выполнения команд: 2 секунды</li>
+        </ul>
+    </div>
+</body>
+</html>
